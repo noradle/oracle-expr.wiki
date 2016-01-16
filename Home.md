@@ -9,6 +9,10 @@ experiment list
   - accept* parsing
   - host
 
+* utl_tcp performance
+  - find the reason for the delay(about around 50ms)
+  - read line performance compare to read whole length and split
+
 * compare output buffering performance
   - package variable
   - how long each item for array perform better
