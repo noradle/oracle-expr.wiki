@@ -8,3 +8,13 @@ experiment list
   - cookie parsing into items
   - accept* parsing
   - host
+
+* compare output buffering performance
+  - package variable
+  - how long each item for array perform better
+  - array types: index-by, nested table
+  - lob
+
+* ztag performance
+
+* native compilation
